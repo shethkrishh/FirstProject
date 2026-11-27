@@ -15,9 +15,9 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class LoginActivity extends AppCompatActivity {
 
-    EditText email, password;
+    EditText email,password;
     Button login;
-    TextView forgot, register;
+    TextView forgot,register;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);

@@ -15,7 +15,7 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class RegisterActivity extends AppCompatActivity {
 
-    EditText name, email, password, cpassword;
+    EditText name,email,password,cpassword;
     Button register;
     TextView login;
 

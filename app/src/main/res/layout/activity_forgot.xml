@@ -2,6 +2,7 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:orientation="vertical"
     android:gravity="center"
     android:id="@+id/main"
@@ -22,14 +23,41 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Enter Your Email"
+        android:background="@drawable/customedittext"
+        android:drawableLeft="@drawable/email_vector"
+        android:drawablePadding="10dp"
         android:inputType="textEmailAddress"/>
+
+    <EditText
+        android:id="@+id/oldpassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/customedittext"
+        android:drawableLeft="@drawable/password_vector"
+        android:drawablePadding="10dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:hint="Enter Your Old Password"
+        android:inputType="textEmailAddress"/>
+
+    <EditText
+    android:id="@+id/newpassword"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+        android:background="@drawable/customedittext"
+        android:drawableLeft="@drawable/password_vector"
+        android:drawablePadding="10dp"
+        android:layout_marginBottom="10dp"
+    android:hint="Enter Your New Password"
+    android:inputType="textEmailAddress"/>
 
     <Button
         android:id="@+id/reset"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="RESET PASSWORD"
-        android:backgroundTint="#1976D2"/>
+        app:backgroundTint="@null"
+        android:background="@drawable/custombutton"/>
 
     <TextView
         android:id="@+id/backlogin"

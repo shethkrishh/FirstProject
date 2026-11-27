@@ -2,6 +2,7 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:orientation="vertical"
     android:id="@+id/main"
     android:gravity="center"
@@ -22,6 +23,9 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Enter Email"
+        android:background="@drawable/customedittext"
+        android:drawableLeft="@drawable/email_vector"
+        android:drawablePadding="10dp"
         android:inputType="textEmailAddress"/>
 
     <EditText
@@ -29,6 +33,10 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Enter Password"
+        android:layout_marginTop="10dp"
+        android:drawableLeft="@drawable/password_vector"
+        android:drawablePadding="10dp"
+        android:background="@drawable/customedittext"
         android:inputType="textPassword"/>
 
     <TextView
@@ -45,7 +53,9 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="LOGIN"
-        android:backgroundTint="#1976D2"/>
+        app:backgroundTint="@null"
+        android:background="@drawable/custombutton"
+        />
 
     <TextView
         android:id="@+id/register"
