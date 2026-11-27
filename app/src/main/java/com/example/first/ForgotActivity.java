@@ -15,7 +15,7 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class ForgotActivity extends AppCompatActivity {
 
-    EditText email;
+    EditText email,oldpassword,newpassword;
     Button reset;
     TextView backlogin;
 
@@ -31,6 +31,8 @@ public class ForgotActivity extends AppCompatActivity {
         });
 
         email = findViewById(R.id.email);
+        oldpassword=findViewById(R.id.oldpassword);
+        newpassword=findViewById(R.id.newpassword);
         reset = findViewById(R.id.reset);
         backlogin = findViewById(R.id.backlogin);
 
