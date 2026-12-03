@@ -66,6 +66,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="REGISTER"
+        android:layout_marginTop="20dp"
         app:backgroundTint="@null"
         android:background="@drawable/custombutton"
         />

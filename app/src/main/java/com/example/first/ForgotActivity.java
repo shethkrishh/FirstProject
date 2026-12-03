@@ -2,6 +2,7 @@ package com.example.first;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
@@ -30,25 +31,31 @@ public class ForgotActivity extends AppCompatActivity {
             return insets;
         });
 
-        email = findViewById(R.id.email);
+        email=findViewById(R.id.email);
         oldpassword=findViewById(R.id.oldpassword);
         newpassword=findViewById(R.id.newpassword);
-        reset = findViewById(R.id.reset);
-        backlogin = findViewById(R.id.backlogin);
+        reset=findViewById(R.id.reset);
+        backlogin=findViewById(R.id.backlogin);
 
-        reset.setOnClickListener(v -> {
-
-            if (email.getText().toString().isEmpty()) {
-                email.setError("Enter Email");
-                email.requestFocus();
-            }
-            else {
-                Toast.makeText(this, "Reset Link Sent", Toast.LENGTH_SHORT).show();
+        reset.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                if (email.getText().toString().isEmpty()) {
+                    email.setError("Enter Email");
+                    email.requestFocus();
+                }
+                else {
+                    Toast.makeText(ForgotActivity.this, "Reset Link Sent", Toast.LENGTH_SHORT).show();
+                }
             }
         });
 
-        backlogin.setOnClickListener(v -> {
-            startActivity(new Intent(ForgotActivity.this, LoginActivity.class));
+        backlogin.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent=new Intent(ForgotActivity.this,LoginActivity.class);
+                startActivity(intent);
+            }
         });
     }
 }
