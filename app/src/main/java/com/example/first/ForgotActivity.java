@@ -45,7 +45,7 @@ public class ForgotActivity extends AppCompatActivity {
                     email.requestFocus();
                 }
                 else {
-                    Toast.makeText(ForgotActivity.this, "Reset Link Sent", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(ForgotActivity.this,"Reset Link Sent",Toast.LENGTH_SHORT).show();
                 }
             }
         });
