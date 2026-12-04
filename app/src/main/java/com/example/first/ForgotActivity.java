@@ -59,7 +59,7 @@ public class ForgotActivity extends AppCompatActivity {
                 else {
                     String updatePassword="update user set password='"+newpassword.getText().toString()+"' where email='"+email.getText().toString()+"'";
                     db.execSQL(updatePassword);
-                    Toast.makeText(ForgotActivity.this,"Password Changed Successfully",Toast.LENGTH_SHORT).show();
+                    Toast.makeText(ForgotActivity.this,"Password Changed Successfully.",Toast.LENGTH_SHORT).show();
                     Intent intent=new Intent(ForgotActivity.this, LoginActivity.class);
                     startActivity(intent);
                 }
