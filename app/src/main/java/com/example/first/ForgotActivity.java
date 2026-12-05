@@ -1,6 +1,7 @@
 package com.example.first;
 
 import android.content.Intent;
+import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.os.Bundle;
 import android.view.View;
@@ -57,11 +58,20 @@ public class ForgotActivity extends AppCompatActivity {
                     email.requestFocus();
                 }
                 else {
-                    String updatePassword="update user set password='"+newpassword.getText().toString()+"' where email='"+email.getText().toString()+"'";
-                    db.execSQL(updatePassword);
-                    Toast.makeText(ForgotActivity.this,"Password Changed Successfully.",Toast.LENGTH_SHORT).show();
-                    Intent intent=new Intent(ForgotActivity.this, LoginActivity.class);
-                    startActivity(intent);
+                    String checkoldpassword="select password from user where email='"+email.getText().toString()+"'";
+                    Cursor cursor=db.rawQuery(checkoldpassword,null);
+
+                    if(cursor.moveToNext()){
+                        String dbpassword=cursor.getString(0);
+                    if(dbpassword.equals(oldpassword.getText().toString())) {
+                        String updatePassword = "update user set password='" + newpassword.getText().toString() + "' where email='" + email.getText().toString() + "'";
+                        db.execSQL(updatePassword);
+                        Toast.makeText(ForgotActivity.this, "Password Changed Successfully.", Toast.LENGTH_SHORT).show();
+                        Intent intent = new Intent(ForgotActivity.this, LoginActivity.class);
+                        startActivity(intent);
+                    }else{
+                        Toast.makeText(ForgotActivity.this,"Enter Old Password correctly.",Toast.LENGTH_SHORT).show();
+                    }}
                 }
             }
         });

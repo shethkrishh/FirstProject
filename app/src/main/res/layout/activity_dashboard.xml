@@ -17,6 +17,7 @@
         android:layout_marginTop="100dp"
         />
     <Button
+        android:id="@+id/deleteuser"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
@@ -26,6 +27,7 @@
         android:background="@drawable/custombutton"/>
 
     <Button
+        android:id="@+id/logout"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
@@ -35,6 +37,7 @@
         android:background="@drawable/custombutton"/>
 
     <Button
+        android:id="@+id/profile"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
@@ -44,6 +47,7 @@
         android:background="@drawable/custombutton"/>
 
     <Button
+        android:id="@+id/category"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
@@ -53,6 +57,7 @@
         android:background="@drawable/custombutton"/>
 
     <Button
+        android:id="@+id/wishlist"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
