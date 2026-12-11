@@ -47,6 +47,15 @@ public class Dashboard extends AppCompatActivity {
             }
         });
 
+        profile=findViewById(R.id.profile);
+        profile.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent=new Intent(Dashboard.this, Profile.class);
+                startActivity(intent);
+            }
+        });
+
 
     }
 }

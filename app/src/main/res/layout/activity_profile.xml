@@ -47,7 +47,7 @@
         android:background="@drawable/customedittext"
         android:drawableLeft="@drawable/password_vector"
         android:drawablePadding="10dp"
-        android:inputType="textPassword"/>
+        />
 
     <EditText
         android:id="@+id/cpassword"
@@ -59,10 +59,11 @@
         android:drawableLeft="@drawable/password_vector"
         android:drawablePadding="10dp"
         android:background="@drawable/customedittext"
-        android:inputType="textPassword"/>
+        android:inputType="textPassword"
+        android:visibility="gone"/>
 
     <Button
-        android:id="@+id/register"
+        android:id="@+id/editbtn"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Edit Profile"
@@ -70,5 +71,15 @@
         app:backgroundTint="@null"
         android:background="@drawable/custombutton"
         />
+
+    <Button
+        android:id="@+id/updatebtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/custombutton"
+        android:text="Update Profile"
+        app:backgroundTint="@null"
+        android:visibility="gone"/>
 
 </LinearLayout>

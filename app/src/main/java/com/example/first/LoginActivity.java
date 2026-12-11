@@ -65,6 +65,7 @@ public class LoginActivity extends AppCompatActivity {
                             sp.edit().putString("user_id",cursor.getString(0)).commit();
                             sp.edit().putString("user_name",cursor.getString(1)).commit();
                             sp.edit().putString("user_email",cursor.getString(2)).commit();
+                            sp.edit().putString("user_password",cursor.getString(3)).commit();
                         }
 
                         Toast.makeText(LoginActivity.this,"Login Successful",Toast.LENGTH_SHORT).show();
