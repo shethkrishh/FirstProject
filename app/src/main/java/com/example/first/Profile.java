@@ -84,7 +84,7 @@ public class Profile extends AppCompatActivity {
 
                     sp.edit().putString("user_name",name.getText().toString()).commit();
                     sp.edit().putString("user_email",email.getText().toString()).commit();
-                    sp.edit().putString("user_password",    password.getText().toString()).commit();
+                    sp.edit().putString("user_password",password.getText().toString()).commit();
 
                     Toast.makeText(Profile.this,"Profile Updated Successfully",Toast.LENGTH_SHORT).show();
                     setData(false);
@@ -97,7 +97,6 @@ public class Profile extends AppCompatActivity {
             }
         });
     }
-
         void setData(Boolean b){
             name.setEnabled(b);
             email.setEnabled(b);
