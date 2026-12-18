@@ -12,6 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.First">
         <activity
+            android:name=".SubcategoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".item_subcategory"
+            android:exported="false" />
+        <activity
             android:name=".CategoryActivity"
             android:exported="false" />
         <activity

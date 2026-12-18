@@ -56,6 +56,7 @@ public class Dashboard extends AppCompatActivity {
             }
         });
 
+        category=findViewById(R.id.category);
         category.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {

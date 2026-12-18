@@ -1,6 +1,7 @@
 package com.example.first;
 
 import android.content.Context;
+import android.content.Intent;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -42,9 +43,21 @@ public class CategoryAdapter extends RecyclerView.Adapter<CategoryAdapter.ViewHo
 
     @Override
     public void onBindViewHolder(@NonNull CategoryAdapter.ViewHolder holder, int position) {
+
         holder.image.setImageResource(imageArray[position]);
         holder.name.setText(nameArray[position]);
 
+        holder.itemView.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+
+                Intent intent = new Intent(context, SubcategoryActivity.class);
+
+                intent.putExtra("categoryId", idArray[position]);
+
+                context.startActivity(intent);
+            }
+        });
     }
 
     @Override
