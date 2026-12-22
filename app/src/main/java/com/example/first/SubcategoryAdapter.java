@@ -7,7 +7,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ImageView;
 import android.widget.TextView;
-
+import android.content.Intent;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
@@ -50,6 +50,16 @@ public class SubcategoryAdapter extends RecyclerView.Adapter<SubcategoryAdapter.
 
         holder.image.setImageResource(arrayList.get(position).getImage());
         holder.name.setText(arrayList.get(position).getName());
+        holder.itemView.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+
+                Intent intent = new Intent(context, ProductActivity.class);
+                intent.putExtra("subcategoryId", arrayList.get(position).getId());
+
+                context.startActivity(intent);
+            }
+        });
     }
 
     @Override
